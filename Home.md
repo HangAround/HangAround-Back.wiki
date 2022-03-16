@@ -1,9 +1,9 @@
-## Branch 분류
+### Branch 분류
 > main: 배포를 위한 버전 관리 branch. (unique)  
 >   develop: 작업물을 합치기 위한 branch. 작업물을 테스트할 때 사용한다. (unique)  
 >   feature-[작업 분류]: 단위 별 작업 branch. 개인 별로 작업할 때 사용한다.  
 
-## 커밋 규칙
+### 커밋 규칙
 1. 가장 유명한 커밋 메시지 규칙 따르기 [참고 자료](https://jason-api.tistory.com/89)
 >     - 영어로 사용하도록 할 것. → 회의 때 결정
 >     - 명령어로 시작할 것.
